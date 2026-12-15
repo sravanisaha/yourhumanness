@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- 1) Paste your Google Tag Manager snippet here.
+     2) Copy the rest of <head> (charset, viewport, stylesheet link, fonts, favicon) from contact.html or the-steady-mind.html. -->
+<title>Register for The Steady Mind | Your Humanness</title>
+<meta name="description" content="Register for The Steady Mind, an 8-week mindfulness course for stress, anxiety and overthinking.">
+<meta name="robots" content="noindex">
+<style>
+/* Only what your main stylesheet may not already cover (move into it if you like) */
+.reg-group{border:0;padding:0;margin:0 0 2rem}
+.reg-group legend{font-family:var(--serif);font-size:1.4rem;padding:0;margin-bottom:1rem}
+.field select{width:100%;padding:.65rem .75rem;font:inherit;border:1px solid rgba(0,0,0,.3);border-radius:2px;background:#fff;box-sizing:border-box}
+.reg-hint{display:block;font-size:.9rem;opacity:.8;margin-top:.35rem}
+.reg-check{display:grid;grid-template-columns:auto 1fr;gap:.6rem;align-items:start;line-height:1.55;margin-bottom:1rem}
+.reg-check input{margin-top:.3rem;width:1.1rem;height:1.1rem}
+.reg-note{font-size:.9rem;line-height:1.6;max-width:36rem;margin:1rem auto 0;text-align:center;opacity:.85}
+.reg-gotcha{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+
+<!-- Paste your current nav here (same one used on the-steady-mind.html) -->
+
+<header class="hero container">
+  <span class="eyebrow">The Steady Mind</span>
+  <h1>Save your place.</h1>
+  <p class="sub">An 8-week mindfulness course for stress, anxiety and overthinking, starting [mid-January 2027]. Please complete the form below. I'll read each registration personally and email you within [2–3] days with next steps, including how to pay and confirm your place.</p>
+</header>
+
+<section class="container">
+<!-- Replace YOUR_FORM_ID with the ID of a NEW Formspree form (e.g. "Steady Mind registrations") -->
+<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+  <!-- Formspree hidden fields -->
+  <input type="hidden" name="_subject" value="New registration: The Steady Mind">
+  <input type="hidden" name="_next" value="https://www.yourhumanness.com/the-steady-mind-confirmed.html">
+  <input class="reg-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <fieldset class="reg-group">
+    <legend>About you</legend>
+    <div class="field">
+      <label for="rname">Full name</label>
+      <input type="text" id="rname" name="name" autocomplete="name" required>
+    </div>
+    <div class="field">
+      <label for="remail">Email</label>
+      <input type="email" id="remail" name="email" autocomplete="email" required>
+    </div>
+    <div class="field">
+      <label for="rphone">Phone (optional)</label>
+      <input type="tel" id="rphone" name="phone" autocomplete="tel">
+    </div>
+  </fieldset>
+
+  <fieldset class="reg-group">
+    <legend>Your practice</legend>
+    <div class="field">
+      <label for="rexp">Experience with mindfulness or meditation</label>
+      <select id="rexp" name="experience" required>
+        <option value="">Choose one</option>
+        <option>None, this is new to me</option>
+        <option>A little (apps, occasional practice)</option>
+        <option>Some (regular practice or a past course)</option>
+        <option>A lot (long-term practice)</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="rwhy">What brings you to this course?</label>
+      <textarea id="rwhy" name="why" required></textarea>
+    </div>
+    <div class="field">
+      <label for="raware">Anything you'd like me to be aware of? (optional)</label>
+      <textarea id="raware" name="aware"></textarea>
+      <span class="reg-hint">For example, a mental health condition, current treatment, or past experiences that may be relevant. Share only what you're comfortable sharing. You can also email me directly instead.</span>
+    </div>
+  </fieldset>
+
+  <fieldset class="reg-group">
+    <legend>Please confirm</legend>
+    <label class="reg-check"><input type="checkbox" name="confirm_age" value="yes" required>
+      <span>I am 18 or older.</span></label>
+    <label class="reg-check"><input type="checkbox" name="confirm_education" value="yes" required>
+      <span>I understand The Steady Mind is an educational mindfulness course. It is not therapy, counselling or medical treatment, and it is not a substitute for care from a health professional.</span></label>
+    <label class="reg-check"><input type="checkbox" name="confirm_provider" value="yes" required>
+      <span>If I am experiencing a mental health condition, am in treatment, or have a history of trauma, I have spoken with, or will speak with, my healthcare provider about joining.</span></label>
+    <label class="reg-check"><input type="checkbox" name="confirm_participation" value="yes" required>
+      <span>I understand I can adapt, pause or step out of any practice, and that I take part at my own discretion and responsibility.</span></label>
+    <label class="reg-check"><input type="checkbox" name="confirm_privacy" value="yes" required>
+      <span>I agree that Your Humanness may use the information in this form to assess and organize my participation in the course. It will not be shared with others.</span></label>
+    <!-- Have your waiver wording reviewed (insurer or lawyer) and edit the checkboxes above to match. -->
+  </fieldset>
+
+  <div class="center">
+    <button class="btn" type="submit">Submit my registration</button>
+  </div>
+  <p class="reg-note">Submitting this form doesn't charge you. You'll receive payment details by email after I've reviewed it. If you are in crisis or need urgent support, call or text 9-8-8 (Canada's Suicide Crisis Helpline, 24/7).</p>
+
+</form>
+</section>
+
+<!-- Footer: copy from the-steady-mind.html -->
+</body>
+</html>
