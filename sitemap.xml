@@ -26,6 +26,18 @@
   </url>
 
   <url>
+    <loc>https://www.yourhumanness.com/for-individuals.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.yourhumanness.com/the-steady-mind.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
     <loc>https://www.yourhumanness.com/immersive-labs.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
