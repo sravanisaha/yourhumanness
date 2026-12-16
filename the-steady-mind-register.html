@@ -23,29 +23,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>
+/* Only what your main stylesheet may not already cover (move into it if you like) */
+.reg-group{border:0;padding:0;margin:0 0 2rem}
+.reg-group legend{font-family:var(--serif);font-size:1.4rem;padding:0;margin-bottom:1rem}
+.reg-hint{display:block;font-size:.88rem;color:var(--muted);margin-top:.35rem}
+.reg-check{display:grid;grid-template-columns:auto 1fr;gap:.6rem;align-items:start;line-height:1.55;margin-bottom:1rem;font-size:.95rem;color:var(--ink-soft)}
+.reg-check input{margin-top:.3rem;width:1.1rem;height:1.1rem}
+.reg-note{font-size:.9rem;line-height:1.6;max-width:36rem;margin:1rem auto 0;text-align:center;color:var(--muted)}
+.reg-gotcha{position:absolute;left:-9999px}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCJ75NCN"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-
-<title>Register for The Steady Mind | Your Humanness</title>
-<meta name="description" content="Register for The Steady Mind, an 8-week mindfulness course for stress, anxiety and overthinking.">
-<meta name="robots" content="noindex">
-<style>
-/* Only what your main stylesheet may not already cover (move into it if you like) */
-.reg-group{border:0;padding:0;margin:0 0 2rem}
-.reg-group legend{font-family:var(--serif);font-size:1.4rem;padding:0;margin-bottom:1rem}
-.field select{width:100%;padding:.65rem .75rem;font:inherit;border:1px solid rgba(0,0,0,.3);border-radius:2px;background:#fff;box-sizing:border-box}
-.reg-hint{display:block;font-size:.9rem;opacity:.8;margin-top:.35rem}
-.reg-check{display:grid;grid-template-columns:auto 1fr;gap:.6rem;align-items:start;line-height:1.55;margin-bottom:1rem}
-.reg-check input{margin-top:.3rem;width:1.1rem;height:1.1rem}
-.reg-note{font-size:.9rem;line-height:1.6;max-width:36rem;margin:1rem auto 0;text-align:center;opacity:.85}
-.reg-gotcha{position:absolute;left:-9999px}
-</style>
-</head>
-<body>
 
 <!-- Paste your current nav here (same one used on the-steady-mind.html) -->
 <nav class="nav"><div class="nav-inner">
@@ -66,9 +59,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </a>
 <button class="nav-toggle" aria-label="Menu">≡</button>
 <ul class="nav-links">
-<li><a href="for-individuals.html" aria-current="page">For Individuals</a></li>
+<li><a href="for-individuals.html" class="active" aria-current="page">For Individuals</a></li>
 <li><a href="mindfulness-circle.html">Mindfulness Circle</a></li>
-<li><a href="immersive-labs.html" class="active">Immersive Labs</a></li>
+<li><a href="immersive-labs.html">Immersive Labs</a></li>
 <li><a href="organizations.html">Organizations</a></li>
 <li><a href="conferences.html">Conferences</a></li>
 <li><a href="events.html">Events</a></li>
@@ -81,7 +74,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="hero container">
   <span class="eyebrow">The Steady Mind</span>
   <h1>Save your place.</h1>
-  <p class="sub">An 8-week mindfulness course for stress, anxiety and overthinking, starting [mid-January 2027]. Please complete the form below. I'll read each registration personally and email you within [2–3] days with next steps, including how to pay and confirm your place.</p>
+  <p class="sub">An 8-week mindfulness course for stress, anxiety and overthinking, starting mid-January 2027. Please complete the form below. I'll read each registration personally and email you within 3 days with next steps, including how to pay and confirm your place.</p>
 </header>
 
 <section class="container">
@@ -159,7 +152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- Footer: copy from the-steady-mind.html -->
 <!-- Footer: copy from about.html (include Blog link in the footer nav) -->
 <footer><div class="foot-inner">
-<div><a href="index.html" class="brand">Your Humanness</a>
+<div><a href="index.html" class="brand"><span>Your Human<em>ness</em></span></a>
 <p style="font-size:.85rem;margin-top:.5rem;max-width:280px">Reclaiming attention. Cultivating creativity. Staying Human.</p></div>
 <ul class="foot-links">
 <li><a href="mindfulness-circle.html">Our Mindfulness Circle</a></li>
