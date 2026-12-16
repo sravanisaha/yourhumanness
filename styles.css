@@ -216,6 +216,7 @@ footer{
   max-width:var(--max);margin:0 auto;padding:0 1.5rem;
   display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap;
 }
+.foot-inner .brand{gap:0}
 .foot-links{display:flex;gap:1.2rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
 .foot-links a{color:var(--ink-soft);font-size:.9rem;border:none}
 .foot-links a:hover{color:var(--accent)}
@@ -346,7 +347,12 @@ input[type=tel]{
 }
 /* Keeps the menu on one line when it includes For Individuals */
 @media(min-width:1001px){
-  .nav-links:has(a[href="for-individuals.html"]){flex-wrap:nowrap;gap:clamp(.5rem,.95vw,.8rem)}
-  .nav-links:has(a[href="for-individuals.html"]) a{white-space:nowrap;font-size:clamp(.78rem,1.15vw,.85rem)}
-  .nav-links:has(a[href="for-individuals.html"]) a.nav-cta{padding:.5rem 1rem}
+  .nav-links:has(a[href="for-individuals.html"]){flex-wrap:nowrap;gap:clamp(.5rem,1.05vw,.8rem)}
+  .nav-links:has(a[href="for-individuals.html"]) a{white-space:nowrap;font-size:clamp(.8rem,1.2vw,.88rem)}
+  .nav-links:has(a[href="for-individuals.html"]) a.nav-cta{padding:.5rem clamp(.9rem,1.5vw,1.2rem)}
+  /* Pages with the tagline under the logo have less room for the menu */
+  .nav .brand-sub{font-size:.68rem;letter-spacing:.04em}
+  .nav-inner:has(.brand-sub) .nav-links{gap:clamp(.45rem,.9vw,.7rem)}
+  .nav-inner:has(.brand-sub) .nav-links a{font-size:clamp(.76rem,1.08vw,.82rem)}
+  .nav-inner:has(.brand-sub) .nav-links a.nav-cta{padding:.5rem 1rem}
 }
