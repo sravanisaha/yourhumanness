@@ -375,14 +375,10 @@ input[type=tel]{
 }
 .invite-open{display:none}
 .invite form{max-width:none;margin:0}
-.invite fieldset{border:0;padding:0;margin:0 0 .9rem;display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}
-.invite legend{font-size:.88rem;padding:0;margin-bottom:.3rem}
-.invite fieldset label,.invite .invite-check{display:flex;align-items:center;gap:.45rem;margin:0;font-size:.92rem;color:var(--ink-soft);cursor:pointer}
-.invite .invite-check[hidden]{display:none}
-.invite input[type=email],.invite input[type=text]{padding:.65rem .8rem;margin-bottom:.9rem}
+.invite .invite-check{display:flex;align-items:center;gap:.45rem;margin:0;font-size:.92rem;color:var(--ink-soft);cursor:pointer}
+.invite input[type=email]{padding:.65rem .8rem;margin-bottom:.9rem}
 .invite input:focus-visible,.invite button:focus-visible,.invite .btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .invite .btn{width:100%;text-align:center;margin-top:.9rem}
-.invite .invite-team + .invite-check[hidden] + .btn{margin-top:0}
 .invite .invite-small{font-size:.8rem;color:var(--ink-soft);margin:.8rem 0 0}
 .invite .invite-error{font-size:.88rem;color:#9b2c1f;margin:.8rem 0 0}
 .invite-done:focus{outline:none}
