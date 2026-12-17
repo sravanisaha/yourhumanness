@@ -143,6 +143,9 @@ textarea{min-height:140px;resize:vertical}
 .checks label{display:flex;align-items:center;gap:.6rem;font-size:.95rem;color:var(--ink-soft);cursor:pointer}
 .checks input{width:auto}
 
+.form-error{text-align:center;color:#9b2c1f;margin:1rem 0 0}
+.btn[disabled]{opacity:.6;cursor:default}
+
 /* Email signup */
 .signup{
   background:var(--bg-alt);

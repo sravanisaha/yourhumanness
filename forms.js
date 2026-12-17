@@ -36,7 +36,7 @@
         })
         .catch(function () {
           reset();
-          error.textContent = "Sorry, your request didn't go through. Your answers are still here, so please check your connection and try again.";
+          error.textContent = "Sorry, your message didn't go through. Your answers are still here, so please check your connection and try again.";
           error.hidden = false;
         });
     });
