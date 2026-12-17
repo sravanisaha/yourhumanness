@@ -76,6 +76,31 @@ a:hover{border-color:var(--accent)}
 .nav-links a:hover,.nav-links a.active{color:var(--ink);border-bottom-color:var(--accent)}
 .nav-toggle{display:none;background:none;border:none;font-size:1.5rem;color:var(--ink);cursor:pointer}
 
+/* Dropdown menu */
+.has-sub{position:relative}
+.sub-toggle{
+  background:none;border:none;color:var(--ink-soft);cursor:pointer;
+  width:1.5rem;height:1.5rem;padding:0;margin-right:-.3rem;
+  display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;
+}
+.sub-toggle::after{
+  content:"";width:.4rem;height:.4rem;margin-top:-.2rem;
+  border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);
+}
+.sub-menu{list-style:none;margin:0;padding:0}
+@media(min-width:1001px){
+  .has-sub{white-space:nowrap}
+  .sub-menu{
+    position:absolute;top:100%;left:-1.1rem;min-width:11rem;padding:.5rem 0;
+    background:var(--card);border:1px solid var(--line);border-radius:6px;
+    box-shadow:0 14px 32px -18px rgba(43,37,32,.35);
+    visibility:hidden;opacity:0;transition:opacity .15s ease,visibility .15s;
+  }
+  .has-sub:hover .sub-menu,.has-sub.is-open .sub-menu{visibility:visible;opacity:1}
+  .nav-links .sub-menu a{display:block;padding:.5rem 1.1rem;border:none}
+  .nav-links .sub-menu a:hover,.nav-links .sub-menu a.active{color:var(--accent)}
+}
+
 /* Sections */
 section{padding:5rem 0}
 .section-tight{padding:3.5rem 0}
@@ -241,6 +266,9 @@ footer{
   .nav-links li:last-child{border:none}
   .nav-inner{position:relative}
   .nav-links a{white-space:nowrap}
+  .sub-toggle{display:none}
+  .sub-menu{padding:.3rem 0 0 1.1rem}
+  .nav-links .sub-menu li{padding:.35rem 0;border:none}
 }
 /* Mobile Optimization for Hero Section */
 @media (max-width: 768px) {
