@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const orgField = document.getElementById('org-field');
   if (reachingAs && orgField) {
     const update = () => {
-      orgField.style.display = reachingAs.value === 'Team or Organization' ? 'block' : 'none';
+      orgField.style.display = reachingAs.value === 'A Team or Organisation' ? 'block' : 'none';
     };
     reachingAs.addEventListener('change', update);
     update();
