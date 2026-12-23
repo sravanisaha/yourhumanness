@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MCJ75NCN');</script>
+<!-- End Google Tag Manager -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<title>Take a One-Minute Pause | Your Humanness</title>
+<meta name="description" content="A free, guided one-minute pause: notice one thing around you, then follow a few slow breaths. No experience needed. From Your Humanness, Oakville, Ontario.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://www.yourhumanness.com/pause.html">
+<link rel="stylesheet" href="styles.css?v=20261217">
+<style>
+.pause{min-height:calc(100vh - 80px);display:flex;align-items:center;justify-content:center;text-align:center;padding:4rem 1.5rem}
+.pause-inner{max-width:560px;width:100%}
+.pause h1{margin-bottom:.6rem}
+.pause .sub{font-size:1.15rem;color:var(--ink-soft);margin:0 auto 2rem;max-width:460px}
+.pause-step{display:none}
+.pause-step.is-active{display:block;animation:pauseFade 1.2s ease}
+@keyframes pauseFade{from{opacity:0}to{opacity:1}}
+.pause-prompt{font-family:var(--serif);font-size:clamp(1.8rem,4.5vw,2.6rem);line-height:1.3;color:var(--ink);margin:0 auto 1.2rem;max-width:520px}
+.pause-hint{color:var(--muted);font-size:.95rem;margin-bottom:2.2rem}
+.breath-stage{height:260px;display:flex;align-items:center;justify-content:center;margin-bottom:1rem}
+.breath-circle{width:90px;height:90px;border-radius:50%;background:var(--accent-soft);opacity:.35;transform:scale(1);transition-property:transform,opacity;transition-timing-function:ease-in-out}
+.breath-word{font-family:var(--serif);font-size:1.9rem;color:var(--ink);min-height:2.6rem;margin:0}
+.breath-count{color:var(--muted);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin:.4rem 0 1.8rem}
+.pause-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;align-items:center}
+.pause-skip{background:none;border:none;color:var(--muted);font:inherit;font-size:.9rem;cursor:pointer;padding:.5rem;text-decoration:underline;text-underline-offset:3px}
+.pause-skip:hover{color:var(--ink)}
+.pause button:focus-visible,.pause a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.pause-note{color:var(--muted);font-size:.9rem;margin-top:2.2rem}
+@media(prefers-reduced-motion:reduce){.pause-step.is-active{animation:none}.breath-circle{transition:none}}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCJ75NCN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="nav"><div class="nav-inner">
+<a href="index.html" class="brand">
+  <img src="images/logo.png"
+  alt="Your Humanness logo"
+  style="height:40px;width:40px;
+         object-fit:contain;
+         flex-shrink:0;">
+  <span style="display:flex;
+  flex-direction:column;
+  justify-content:center;
+  line-height:1.3">
+    <span style="font-family:var(--serif);
+    font-size:1.3rem;
+    white-space:nowrap">Your Humanness</span>
+   </span>
+</a>
+<button class="nav-toggle" aria-label="Menu">≡</button>
+<ul class="nav-links">
+<li><a href="for-individuals.html">For Individuals</a></li>
+<li><a href="mindfulness-circle.html">Mindfulness Circle</a></li>
+<li><a href="immersive-labs.html">Immersive Labs</a></li>
+<li class="has-sub"><a href="organizations.html">For Organizations</a><button class="sub-toggle" type="button" aria-expanded="false" aria-label="Show For Organizations menu"></button>
+  <ul class="sub-menu">
+    <li><a href="organizations.html">Teams and Workplaces</a></li>
+    <li><a href="conferences.html">Conferences</a></li>
+    <li><a href="community-partners.html">Community Partners</a></li>
+  </ul>
+</li>
+<li><a href="events.html">Events</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="work-with-us.html" class="nav-cta">Work With Us</a></li>
+</ul>
+</div></nav>
+
+<!-- Pause -->
+<main class="pause">
+<div class="pause-inner">
+
+  <section class="pause-step is-active" id="step-welcome" aria-labelledby="pause-title">
+    <span class="eyebrow">A one-minute pause</span>
+    <h1 id="pause-title">Take a moment for yourself.</h1>
+    <p class="sub">Notice one small thing, then follow a few slow breaths. It takes about a minute, and there's nothing you need to get right.</p>
+    <button class="btn" type="button" id="pause-begin">Begin</button>
+    <p class="pause-note">Find a comfortable position. You can keep your eyes open.</p>
+  </section>
+
+  <section class="pause-step" id="step-notice" aria-labelledby="notice-text" tabindex="-1">
+    <span class="eyebrow">Notice</span>
+    <p class="pause-prompt" id="notice-text">Notice one sound around you right now.</p>
+    <p class="pause-hint">Take your time. There's no rush.</p>
+    <div class="pause-actions">
+      <button class="btn" type="button" id="pause-to-breath">Continue to breathing</button>
+    </div>
+  </section>
+
+  <section class="pause-step" id="step-breath" aria-label="Breathing" tabindex="-1">
+    <div class="breath-stage" aria-hidden="true"><div class="breath-circle" id="breath-circle"></div></div>
+    <p class="breath-word" id="breath-word" aria-live="polite">Breathe in</p>
+    <p class="breath-count" id="breath-count">Breath 1 of 3</p>
+    <div class="pause-actions">
+      <button class="pause-skip" type="button" id="pause-skip">Skip to the end</button>
+    </div>
+  </section>
+
+  <section class="pause-step" id="step-end" aria-labelledby="end-title" tabindex="-1">
+    <span class="eyebrow">Welcome back</span>
+    <h1 id="end-title">Notice how you feel now.</h1>
+    <p class="sub">You can come back to this pause any time you need it.</p>
+    <div class="pause-actions">
+      <a class="btn" href="mindfulness-circle.html">Pause with us on Saturday</a>
+      <button class="btn btn-outline" type="button" id="pause-again">Pause again</button>
+    </div>
+    <p class="pause-note">Our Mindfulness Circle is a free, guided session online, every Saturday, 10:00–10:45 am ET.</p>
+  </section>
+
+</div>
+</main>
+
+<script>
+(function () {
+  var PROMPTS = [
+    'Notice one sound around you right now.',
+    'Feel your feet on the ground.',
+    'Notice three colours you can see.',
+    'Notice where your body touches the chair.',
+    'Notice the temperature of the air on your skin.',
+    'It\u2019s ok to pause today.',
+    'You don\u2019t have to figure out everything now.'
+  ];
+  var BREATHS = 3, IN = 4000, OUT = 6000;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var steps = {};
+  ['welcome', 'notice', 'breath', 'end'].forEach(function (n) { steps[n] = document.getElementById('step-' + n); });
+  var circle = document.getElementById('breath-circle');
+  var word = document.getElementById('breath-word');
+  var count = document.getElementById('breath-count');
+  var timers = [];
+  var last = -1;
+
+  function clearTimers() { timers.forEach(clearTimeout); timers = []; }
+  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+  function track(name) { (window.dataLayer = window.dataLayer || []).push({ event: 'pause_' + name }); }
+
+  function show(name, focusEl) {
+    Object.keys(steps).forEach(function (n) { steps[n].classList.toggle('is-active', n === name); });
+    (focusEl || steps[name]).focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }
+
+  function notice() {
+    clearTimers();
+    var i;
+    do { i = Math.floor(Math.random() * PROMPTS.length); } while (i === last && PROMPTS.length > 1);
+    last = i;
+    document.getElementById('notice-text').textContent = PROMPTS[i];
+    show('notice');
+    track('start');
+  }
+
+  function setCircle(scale, ms) {
+    circle.style.transitionDuration = reduce ? '0ms' : ms + 'ms';
+    circle.style.transform = reduce ? 'scale(1.6)' : 'scale(' + scale + ')';
+    circle.style.opacity = scale > 1.5 ? '.6' : '.35';
+  }
+
+  function breathe(n) {
+    if (n > BREATHS) { end(); return; }
+    count.textContent = 'Breath ' + n + ' of ' + BREATHS;
+    word.textContent = 'Breathe in';
+    setCircle(2.6, IN);
+    later(function () {
+      word.textContent = 'Breathe out';
+      setCircle(1, OUT);
+      later(function () { breathe(n + 1); }, OUT);
+    }, IN);
+  }
+
+  function startBreath() {
+    clearTimers();
+    setCircle(1, 0);
+    show('breath');
+    later(function () { breathe(1); }, 600);
+  }
+
+  function end() {
+    clearTimers();
+    show('end', document.getElementById('end-title'));
+    track('complete');
+  }
+
+  document.getElementById('pause-begin').addEventListener('click', notice);
+  document.getElementById('pause-to-breath').addEventListener('click', startBreath);
+  document.getElementById('pause-skip').addEventListener('click', end);
+  document.getElementById('pause-again').addEventListener('click', notice);
+  document.getElementById('end-title').setAttribute('tabindex', '-1');
+})();
+</script>
+
+<!-- Footer -->
+<footer><div class="foot-inner">
+<div>
+<a href="index.html" class="brand">Your Humanness</a>
+<p style="font-size:.85rem;margin-top:.5rem;max-width:280px">
+Reclaiming attention. Cultivating creativity.
+Staying Human.</p>
+</div>
+<ul class="foot-links">
+<li><a href="mindfulness-circle.html">Mindfulness Circle</a></li>
+<li><a href="immersive-labs.html">Immersive Labs</a></li>
+<li><a href="organizations.html">Organizations</a></li>
+<li><a href="conferences.html">Conferences</a></li>
+<li><a href="events.html">Events</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<!-- Social Links -->
+<div style="display:flex;justify-content:center;
+gap:1.5rem;flex-wrap:wrap;margin-bottom:1rem">
+  <a href="https://www.facebook.com/yourhumanness"
+  target="_blank" rel="noopener noreferrer"
+  style="color:var(--ink-soft);font-size:.88rem;
+  border:none;">Facebook</a>
+
+  <a href="https://www.linkedin.com/company/yourhumanness/"
+  target="_blank" rel="noopener noreferrer"
+  style="color:var(--ink-soft);font-size:.88rem;
+  border:none;">LinkedIn</a>
+
+  <a href="https://www.facebook.com/groups/ourmindfulnesscircle"
+  target="_blank" rel="noopener noreferrer"
+  style="color:var(--ink-soft);font-size:.88rem;
+  border:none;">Mindfulness Circle Community</a>
+
+  <a href="https://www.instagram.com/yourhumanness"
+  target="_blank" rel="noopener noreferrer"
+  style="color:var(--ink-soft);font-size:.88rem;
+  border:none;">Instagram</a>
+</div>
+
+<p class="copy">© Your Humanness. Made with care.</p>
+</div></footer>
+
+<script src="script.js?v=20261217"></script>
+</body>
+</html>
