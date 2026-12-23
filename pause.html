@@ -113,7 +113,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="breath-word" id="breath-word" aria-live="polite">Breathe in</p>
     <p class="breath-count" id="breath-count">Breath 1 of 3</p>
     <div class="pause-actions">
-      <button class="pause-skip" type="button" id="pause-skip">Skip to the end</button>
+      <button class="pause-skip" type="button" id="pause-skip">Next step, please</button>
     </div>
   </section>
 
@@ -135,13 +135,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 (function () {
   var PROMPTS = [
     'Notice one thing you can hear, see or feel right now.',
-    'Notice the part of your body that\u2019s supported by, or in contact with, a chair, the floor or a bed.',
+    'Notice the part of your body that\u2019s in contact with a chair, the floor or a bed.',
     'Notice the temperature of the air on your skin.',
     'Notice one thing that\u2019s going well, however small.',
     'It\u2019s ok to pause today.',
     'You don\u2019t have to figure out everything now.'
   ];
-  var BREATHS = 3, IN = 4000, OUT = 6000;
+  var BREATHS = 3, IN = 5000, OUT = 7000, REST = 1000;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var steps = {};
@@ -186,7 +186,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     later(function () {
       word.textContent = 'Breathe out';
       setCircle(1, OUT);
-      later(function () { breathe(n + 1); }, OUT);
+      later(function () { breathe(n + 1); }, OUT + REST);
     }, IN);
   }
 
