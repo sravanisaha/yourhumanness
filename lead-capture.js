@@ -73,8 +73,8 @@
     track();
     form.hidden = true;
     card.querySelector('.invite-intro').hidden = true;
-    card.querySelector('.invite-title').textContent = 'You\'re in';
-    done.innerHTML = '<p>We\'ve just emailed you the link for Saturday. See you there!</p>' +
+    card.querySelector('.invite-title').textContent = 'Almost there';
+    done.innerHTML = '<p>Check your inbox and tap the button in our email to get your Saturday link.</p>' +
       '<a class="btn" href="pause.html">Take a one-minute pause now</a>';
     done.hidden = false;
     done.focus();
