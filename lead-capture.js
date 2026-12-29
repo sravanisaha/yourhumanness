@@ -5,7 +5,6 @@
   var KIT_URL = 'https://app.kit.com/forms/9457943/subscriptions';
   var TAG_CIRCLE = '23530652';
   var TAG_NEWSLETTER = '23530654';
-  var REGISTER_URL = 'https://luma.com/sravani-all-events';
   var SHOW_AFTER_SECONDS = 20;
   var SHOW_AFTER_SCROLL = 0.4;  // 40% of the way down the page
   var HIDE_DAYS = 30;           // how long it stays away after someone closes it
@@ -75,9 +74,9 @@
     track();
     form.hidden = true;
     card.querySelector('.invite-intro').hidden = true;
-    card.querySelector('.invite-title').textContent = 'You\'re invited';
-    done.innerHTML = '<p>One last step: choose any Saturday to get your Google Meet link. The same link works every week.</p>' +
-      '<a class="btn" href="' + REGISTER_URL + '" target="_blank" rel="noopener noreferrer">Choose my Saturday</a>';
+    card.querySelector('.invite-title').textContent = 'You\'re in';
+    done.innerHTML = '<p>We\'ve just emailed you the link for Saturday. See you there!</p>' +
+      '<a class="btn" href="pause.html">Take a one-minute pause now</a>';
     done.hidden = false;
     done.focus();
   }
