@@ -40,7 +40,7 @@
       '<input type="email" id="invite-email" name="email" autocomplete="email" required>' +
       '<button class="btn" type="submit">Get my free invite</button>' +
       '<p class="invite-error" role="alert" hidden></p>' +
-      '<p class="invite-small">You\'ll also get Friday reminders for the Circle and occasional invites to Your Humanness events. Unsubscribe anytime. <a href="contact.html">Contact us</a>.</p>' +
+      '<p class="invite-small">You\'ll also get Friday reminders for the Circle, invites to Your Humanness events and occasional newsletters. Unsubscribe anytime. <a href="contact.html">Contact us</a>.</p>' +
     '</form>' +
     '<div class="invite-done" tabindex="-1" hidden></div>';
 
