@@ -38,10 +38,9 @@
     '<form class="invite-form" id="invite-form">' +
       '<label class="invite-label" for="invite-email">Email</label>' +
       '<input type="email" id="invite-email" name="email" autocomplete="email" required>' +
-      '<label class="invite-check"><input type="checkbox" name="newsletter"> <span>Also send me the Your Humanness newsletter</span></label>' +
       '<button class="btn" type="submit">Get my free invite</button>' +
       '<p class="invite-error" role="alert" hidden></p>' +
-      '<p class="invite-small">You\'ll get Mindfulness Circle updates from Your Humanness. Unsubscribe anytime. <a href="contact.html">Contact us</a>.</p>' +
+      '<p class="invite-small">You\'ll also get Friday reminders for the Circle and occasional invites to Your Humanness events. Unsubscribe anytime. <a href="contact.html">Contact us</a>.</p>' +
     '</form>' +
     '<div class="invite-done" tabindex="-1" hidden></div>';
 
@@ -87,7 +86,7 @@
     var data = new FormData();
     data.append('email_address', form.elements.email.value);
     data.append('tags[]', TAG_CIRCLE);
-    if (form.elements.newsletter.checked) data.append('tags[]', TAG_NEWSLETTER);
+    data.append('tags[]', TAG_NEWSLETTER);
     error.hidden = true;
     submit.disabled = true;
     submit.textContent = 'Sending…';
